@@ -10,7 +10,7 @@ export default defineConfig(({ command }) => {
     command === "serve"
       ? "/"
       : process.env.VITE_BASE_PATH ||
-        (process.env.VERCEL ? "/" : "/Shanmukhportfolio/");
+        (process.env.VERCEL ? "/" : "/shanmukhportfoliotest/");
 
   return {
     base,
